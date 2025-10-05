@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Lora:ital,wght@0,400..700;1,400..700&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
 body {
     margin: 0;
 }
@@ -7,14 +9,61 @@ nav {
     justify-content: space-between;
     align-items: center;
     padding: 0 16px;
-    background-color: #1665E5;
-    color: white;
+    background-color: #35b5ff;
+    color: rgb(0, 0, 0);
+    font-family: "Archivo Black", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+h1 {
+    font-family: "Lora", serif;
+}
+
+h2 {
+    font-family: "SUSE Mono", sans-serif;
+}
+
+h3 {
+    font-family: "SUSE Mono", sans-serif;
+}
+
+p {
+    font-family: "SUSE Mono", sans-serif;
 }
 
 .container {
     margin: 8px 32px;
 }
 
+.user-container {
+    display: flex;
+}
+
+.w-content {
+	display: grid;
+	grid-template-columns: 50% 50%;
+	gap: 8px;
+}
+
+.user-balance {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 2px;
+    column-gap: 8px;
+}
+
 #my-title {
     color: rebeccapurple;
+}
+
+#Big-Title {
+    color: deeppink;
+}
+
+#log {
+    width: 100%;
+    height: 100px;
+    resize: none;
+    overflow: auto;
 }
