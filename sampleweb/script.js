@@ -1,7 +1,46 @@
-const my_input = document.getElementById("my_input")
-let current_value = 1
+const bal_acc = document.getElementById("bal_acc")
+const bal_cash = document.getElementById("bal_cash")
+const process_type = document.getElementById("process_type")
+const process_amt = document.getElementById("process_amt")
+const log = document.getElementById("log")
 
-function calc(x) {
-	current_value += Number(x) // Calculate Variable `current_value`
-	my_input.value = current_value // Set my_input Value to `current_value`
+let curr_acc = Number(bal_acc.value)
+let curr_cash = Number  (bal_acc.value)
+
+function changeBalance() {
+    curr_acc = Number(bal_acc.value)
+    curr_cash = Number(bal_cash.value)
+    showBalance()
 }
+
+function proceedOperation() {
+    if (process_type.value == "deposit") {
+        if (curr_cash >= Number(process_amt.value)) {
+            curr_acc += Number(process_amt.value)
+            curr_cash -= Number(process_amt.value)
+            showBalance()
+        } else {
+            addLog("Couldn't deposit entered balance.")
+        }
+    } else if (process_type.value == "withdraw") {
+        if (curr_acc >= Number(process_amt.value)) {
+            curr_acc -= Number(process_amt.value)
+            curr_cash += Number(process_amt.value)
+            showBalance()
+        } else {
+            addLog("Couldn't withdraw entered balance.")
+        }
+    }
+}
+
+function showBalance() {
+    bal_acc.value = Number(curr_acc)
+    bal_cash.value = Number(curr_cash)
+    addLog("Current account balance: " + curr_acc + ", Current cash balance: " + curr_cash)
+}
+
+function addLog(text) {
+    log.value = (text + "\n" + log.value).trim()
+}
+
+showBalance()

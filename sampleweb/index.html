@@ -13,15 +13,108 @@
             <p>Week 14</p>
         </nav>
         <div class="container">
-            <h2 id="my-title">Welcome to my ITF Website!</h2>
-            <img src="Cool.png" width="96" alt="Cool" />
+            <div class="user-container">
+                <img src="Assets/SqPro.png" width="150" alt="Profile" />
+                <div>
+                    <h1 id = "Big-Title" >ITF Simple Bank</h1>
+                    <h2 id = "my-title" >Welcome to my very first ITF Website!</h2>
+                </div>
+            </div>
+            <hr>
+            <textarea id="log" disabled> </textarea>
 			<hr>
-			<div>
+                <div class="w-content">
+                    <div class="container">
+                        <div>
+                            <h2 style="margin-top: 0px;"> Account Overview </h2>
+                            <div class="user-container">
+                                <img src="Assets/Assets2/calculator.png" width="120">
+                                <div>
+                                    <h3> Account Infomation </h3>
+                                    <p> Name : Squirtle <br> Type : Savings Account </p> </br>
+                                </div>
+                            </div>
+                        </div>
+                        <br>
+                        <div class="user-container">
+                            <img src="Assets/Assets2/briefcase.png" width="120" alt="brief" />
+                            <div>
+                                <h3> Balance Infomation </h3>
+                                <div class="user-balance">
+                                    <div>
+                                        Current Account Balance
+                                    </div>
+                                    <div>
+                                        <input type="number" id="bal_acc" value="1000" min="0">
+                                    </div>
+                                    <div>
+                                        Current Cash Balance
+                                    </div>
+                                    <div>
+                                        <input type="number" id="bal_cash" value="500" min="0">
+                                    </div>
+                                    <div>
+                                        <button type="button" onclick="changeBalance()"> Change </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <br>
+                        <div class="user-container">
+                            <img src="Assets/Assets2/Cry.png" width="120" alt="cry">
+                            <div>
+                                <h3> Bank Operation </h3>
+                                <select id="process_type">
+                                    <option value="deposit"> Deposit </option>
+                                    <option value="withdraw"> Withdraw </option>
+                                </select>
+                                <input type="number" id="process_amt" value="1" min="1">
+                                <button type="button" onclick="proceedOperation()"> Proceed </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="container">
+                            <div>
+                                <h2 style="margin-top: 8px;"> Financial Tools </h2>
+                            </div>
+                            <div class="user-container">
+                                <img src="Assets/Assets2/cash_register.png" width="120" alt="register">
+                                <div>
+                                    <h3> Currency Converter </h3>
+                                    <div class="user-balance">
+                                        <div>
+                                            Input balance:
+                                        </div>
+                                        <div>
+                                            <input type="number" value="0" min="0">
+                                        </div>
+                                        <div>
+                                            Output balance:
+                                        </div>
+                                        <div>
+                                            <input type="number" value="0" min="0" disabled>
+                                        </div>
+                                        <div>
+                                            <select>
+                                            Input currency
+                                            <option> USD </option>
+                                            <option> THB </option>
+                                            </select>
+                                            <button> Convert </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+			<!-- <div>
 				<label for="my_input">Enter any number:</label>
 				<input type="number" id="my_input" value="1">
 				<button type="button" onclick="calc(this.innerText)">+1</button>
 				<button type="button" onclick="calc(this.innerText)">-1</button>
-			</div>
+			</div> -->
         </div>
     </body>
 	<script src="script.js"></script>
